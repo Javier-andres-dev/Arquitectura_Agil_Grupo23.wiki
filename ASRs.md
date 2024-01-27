@@ -1,4 +1,4 @@
-# Para la generación de los ASR fueron utilizados los métodos relacionados con la validacion de requerimientos de los stakeholders, la consolidación de objetivos de proyecto y revisión del planteamiento del problema.
+### Para la generación de los ASR fueron utilizados los métodos relacionados con la validacion de requerimientos de los stakeholders, la consolidación de objetivos de proyecto y revisión del planteamiento del problema.
 
 
 | **Id**            | **Descripcion**|
