@@ -27,4 +27,3 @@
 | 22  | ASR-22 La arquitectura será implementada por un grupo de 4 desarrolladores en 12 meses.| 
 | 23  | ASR-23 El presupuesto de implentación no debe superar los 500 mil dólares.|
 | 24  | ASR-24 La operación mensual no debe superar los 1,500 dólares mensuales.| 
-| 25  | ASR-25 El producto debe comenzar a operar en 2024.|
